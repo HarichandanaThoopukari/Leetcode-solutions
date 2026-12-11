@@ -12,10 +12,8 @@ class Solution(object):
                 val=stack.pop()
                 d[val]=i
             stack.append(i)
-        while len(stack)!=0:
-            val=stack.pop()
-            d[val]=-1
-            res=[]
+      
+        res=[]
         for i in nums1:
             res.append(d.get(i,-1))
         return res
