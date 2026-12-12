@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0075-sort-colors) |
+| [0141-linked-list-cycle](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0148-sort-list) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0141-linked-list-cycle](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0148-sort-list) |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0141-linked-list-cycle](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
@@ -351,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 ## Merge Sort
 |  |
