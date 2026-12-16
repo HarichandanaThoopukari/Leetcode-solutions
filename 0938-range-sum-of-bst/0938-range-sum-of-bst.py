@@ -21,7 +21,7 @@ class Solution(object):
         r=self.rangeSumBST(root.right,low,high)
         if low<=root.val:
             s+=l
-        if root.val<=root.val:
+        if root.val<=high:
             s+=r
         return s
 
