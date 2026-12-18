@@ -256,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0404-sum-of-left-leaves) |
+| [0841-keys-and-rooms](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0965-univalued-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
@@ -286,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0404-sum-of-left-leaves) |
+| [0841-keys-and-rooms](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0965-univalued-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Hash Table
@@ -346,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0841-keys-and-rooms](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0997-find-the-town-judge) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1791-find-center-of-star-graph](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
