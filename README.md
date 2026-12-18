@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0946-validate-stack-sequences](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0946-validate-stack-sequences) |
 | [0997-find-the-town-judge](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0997-find-the-town-judge) |
 | [1122-relative-sort-array](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1122-relative-sort-array) |
+| [1436-destination-city](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1436-destination-city) |
 | [1441-build-an-array-with-stack-operations](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1078-occurrences-after-bigram](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1078-occurrences-after-bigram) |
+| [1436-destination-city](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1436-destination-city) |
 | [1544-make-the-string-great](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
@@ -295,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0997-find-the-town-judge](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0997-find-the-town-judge) |
 | [1122-relative-sort-array](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1122-relative-sort-array) |
+| [1436-destination-city](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1436-destination-city) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2423-remove-letter-to-equalize-frequency) |
