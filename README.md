@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0148-sort-list) |
+| [0206-reverse-linked-list](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Bit Manipulation
@@ -340,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0143-reorder-list](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0143-reorder-list) |
+| [0206-reverse-linked-list](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [0394-decode-string](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0394-decode-string) |
 | [3483-unique-3-digit-even-numbers](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
