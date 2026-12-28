@@ -4,11 +4,8 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        s=set()
-        for num in nums:
-            if num in s:
-                s.remove(num)
-            else:
-                s.add(num)
+        res=0
+        for i in nums:
+            res=res^i
 
-        return s.pop()
+        return res
