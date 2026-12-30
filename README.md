@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [3467-transform-array-by-parity](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/3467-transform-array-by-parity) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2423-remove-letter-to-equalize-frequency) |
@@ -337,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1122-relative-sort-array](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1122-relative-sort-array) |
 | [1436-destination-city](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1436-destination-city) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2423-remove-letter-to-equalize-frequency) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
