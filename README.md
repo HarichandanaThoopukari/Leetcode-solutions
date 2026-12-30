@@ -488,4 +488,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0802-find-eventual-safe-states) |
+## Database
+|  |
+| ------- |
+| [0183-customers-who-never-order](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0183-customers-who-never-order) |
 <!---LeetCode Topics End-->
