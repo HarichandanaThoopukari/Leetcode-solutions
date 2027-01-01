@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0658-find-k-closest-elements](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0658-find-k-closest-elements) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Divide and Conquer
@@ -493,4 +494,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0183-customers-who-never-order](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0183-customers-who-never-order) |
 | [0197-rising-temperature](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0197-rising-temperature) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/HarichandanaThoopukari/Leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
